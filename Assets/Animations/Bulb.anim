@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Bulb
+  serializedVersion: 7
+  m_Legacy: 0
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves: []
+  m_ScaleCurves: []
+  m_FloatCurves: []
+  m_PPtrCurves:
+  - serializedVersion: 2
+    curve:
+    - time: 0
+      value: {fileID: 21300000, guid: 233b86d3fc520c245b57d3fe5d4644b5, type: 3}
+    - time: 0.083333336
+      value: {fileID: 21300000, guid: 9019e8442cfdd9e4fb450215b49c85bc, type: 3}
+    - time: 0.16666667
+      value: {fileID: 21300000, guid: 06f4867898914cb4a9c0ea661503b87c, type: 3}
+    - time: 0.25
+      value: {fileID: 21300000, guid: 030dbad78615a2e4cb5401b6ac9d09fe, type: 3}
+    - time: 0.33333334
+      value: {fileID: 21300000, guid: 9f908bcce79579e4792ea8981cd84aa8, type: 3}
+    - time: 0.41666666
+      value: {fileID: 21300000, guid: f91eaffbe68ac1945a71479998c3a2e5, type: 3}
+    - time: 0.5
+      value: {fileID: 21300000, guid: c11896ec279a81140af3521e82364d5f, type: 3}
+    - time: 0.5833333
+      value: {fileID: 21300000, guid: f73d7d53d31c74241a5e3c7d5325d086, type: 3}
+    - time: 0.6666667
+      value: {fileID: 21300000, guid: 50c06a939f6bfb74bbc07962ec13e770, type: 3}
+    - time: 0.75
+      value: {fileID: 21300000, guid: 04240db74fd56f64a9e914d420f0c5c4, type: 3}
+    - time: 0.8333333
+      value: {fileID: 21300000, guid: e59cdd841c909ba46b2b9a6d920b79ef, type: 3}
+    - time: 0.9166667
+      value: {fileID: 21300000, guid: 942a4b6455d9c0b4eb6c088053829f70, type: 3}
+    - time: 1
+      value: {fileID: 21300000, guid: 8eee84cb468056e42be468c5a806fb6a, type: 3}
+    - time: 1.0833334
+      value: {fileID: 21300000, guid: a463ccf2f03d44c4081ad750b8f9d7be, type: 3}
+    - time: 1.1666666
+      value: {fileID: 21300000, guid: 876de04deff7bed49b359424d61050f4, type: 3}
+    - time: 1.25
+      value: {fileID: 21300000, guid: bc4c896a538a77c41bfd2014a9b96e42, type: 3}
+    - time: 1.3333334
+      value: {fileID: 21300000, guid: 826f8ad7689af1e43aec27fc9c52616d, type: 3}
+    - time: 1.4166666
+      value: {fileID: 21300000, guid: e88866b2fac315e40bf6b57b8c91378f, type: 3}
+    - time: 1.5
+      value: {fileID: 21300000, guid: 1ca9846db82952c4b9e868af22d2ef57, type: 3}
+    - time: 1.5833334
+      value: {fileID: 21300000, guid: 176a0d96c77c8894e9ac4d8499a05320, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+    flags: 2
+  m_SampleRate: 12
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+    pptrCurveMapping:
+    - {fileID: 21300000, guid: 233b86d3fc520c245b57d3fe5d4644b5, type: 3}
+    - {fileID: 21300000, guid: 9019e8442cfdd9e4fb450215b49c85bc, type: 3}
+    - {fileID: 21300000, guid: 06f4867898914cb4a9c0ea661503b87c, type: 3}
+    - {fileID: 21300000, guid: 030dbad78615a2e4cb5401b6ac9d09fe, type: 3}
+    - {fileID: 21300000, guid: 9f908bcce79579e4792ea8981cd84aa8, type: 3}
+    - {fileID: 21300000, guid: f91eaffbe68ac1945a71479998c3a2e5, type: 3}
+    - {fileID: 21300000, guid: c11896ec279a81140af3521e82364d5f, type: 3}
+    - {fileID: 21300000, guid: f73d7d53d31c74241a5e3c7d5325d086, type: 3}
+    - {fileID: 21300000, guid: 50c06a939f6bfb74bbc07962ec13e770, type: 3}
+    - {fileID: 21300000, guid: 04240db74fd56f64a9e914d420f0c5c4, type: 3}
+    - {fileID: 21300000, guid: e59cdd841c909ba46b2b9a6d920b79ef, type: 3}
+    - {fileID: 21300000, guid: 942a4b6455d9c0b4eb6c088053829f70, type: 3}
+    - {fileID: 21300000, guid: 8eee84cb468056e42be468c5a806fb6a, type: 3}
+    - {fileID: 21300000, guid: a463ccf2f03d44c4081ad750b8f9d7be, type: 3}
+    - {fileID: 21300000, guid: 876de04deff7bed49b359424d61050f4, type: 3}
+    - {fileID: 21300000, guid: bc4c896a538a77c41bfd2014a9b96e42, type: 3}
+    - {fileID: 21300000, guid: 826f8ad7689af1e43aec27fc9c52616d, type: 3}
+    - {fileID: 21300000, guid: e88866b2fac315e40bf6b57b8c91378f, type: 3}
+    - {fileID: 21300000, guid: 1ca9846db82952c4b9e868af22d2ef57, type: 3}
+    - {fileID: 21300000, guid: 176a0d96c77c8894e9ac4d8499a05320, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 1.6666667
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 1
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_Events: []
